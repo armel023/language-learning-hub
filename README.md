@@ -1,4 +1,4 @@
-# A2 Deutsch Hub
+# Deutsch Hub
 
 Personal study app for the Goethe A2 German exam: Flashcards (manual + AI-assisted vocabulary extraction), Lesen (reading practice, Teil 1-4, each exercise checked by an independent AI reviewer), Hören (listening practice, Teil 1-4, with generated audio, exam play limits, transcripts and vocabulary) Schreiben (writing tasks with AI grading and corrections) and Sprechen (live voice conversation with an AI exam partner, Teil 1-3, with feedback from the transcript).
 
