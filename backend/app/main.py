@@ -42,7 +42,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="A2 Deutsch Hub API", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="Deutsch Hub API", version="0.1.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,

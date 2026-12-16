@@ -19,6 +19,10 @@ import { SchreibenHomePage } from "./schreiben/SchreibenHomePage";
 import { SprechenHomePage } from "./sprechen/SprechenHomePage";
 import { SprechenTeilPage } from "./sprechen/SprechenTeilPage";
 import { SchreibenTeilPage } from "./schreiben/SchreibenTeilPage";
+import { A1HomePage } from "./a1/A1HomePage";
+import { A1ModulePage } from "./a1/A1ModulePage";
+import { A1SprechenTeil2Page } from "./a1/sprechen/A1SprechenTeil2Page";
+import { A1SprechenTeil3Page } from "./a1/sprechen/A1SprechenTeil3Page";
 
 export const router = createBrowserRouter([
   {
@@ -47,6 +51,10 @@ export const router = createBrowserRouter([
       { path: "sprechen/teil1", element: <SprechenTeilPage key="teil1" teil={1} /> },
       { path: "sprechen/teil2", element: <SprechenTeilPage key="teil2" teil={2} /> },
       { path: "sprechen/teil3", element: <SprechenTeilPage key="teil3" teil={3} /> },
+      { path: "a1", element: <A1HomePage /> },
+      { path: "a1/:skill", element: <A1ModulePage /> },
+      { path: "a1/sprechen/teil2", element: <A1SprechenTeil2Page /> },
+      { path: "a1/sprechen/teil3", element: <A1SprechenTeil3Page /> },
     ],
   },
 ]);

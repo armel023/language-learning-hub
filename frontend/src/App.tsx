@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { label: "Hören", path: "/hoeren" },
   { label: "Schreiben", path: "/schreiben" },
   { label: "Sprechen", path: "/sprechen" },
+  { label: "A1", path: "/a1" },
 ];
 
 function currentTabValue(pathname: string): string {
@@ -31,7 +32,7 @@ export function App() {
           }}
         >
           <Typography variant="h6" noWrap sx={{ mr: { md: 4 }, px: { xs: 2, md: 0 }, pt: { xs: 1, md: 0 } }}>
-            A2 Deutsch Hub
+            Deutsch Hub
           </Typography>
           <Tabs
             value={currentTabValue(location.pathname)}
